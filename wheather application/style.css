@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Realistic sky gradient */
+  background: linear-gradient(
+    180deg,
+    #87ceeb 0%,
+    #6fb1fc 40%,
+    #4facfe 70%,
+    #2b6cb0 100%
+  );
+}
+
+.app {
+  width: 100%;
+  max-width: 360px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  color: white;
+
+  /* Glassmorphism */
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border-radius: 24px;
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* App title */
+.app h1 {
+  margin-top: 0;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Search input */
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 1.2rem;
+
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+}
+
+input::placeholder {
+  color: #777;
+}
+
+/* Units toggle */
+.units {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 1.2rem;
+}
+
+.units button {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.units button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.units .active {
+  background: white;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Loading & error */
+#error {
+  margin: 0.5rem 0;
+  color: #ffe0e0;
+}
+
+#loading {
+  margin: 0.5rem 0;
+  opacity: 0.9;
+}
+
+/* Weather card */
+.weather-card {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 20px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0.15)
+  );
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* City name */
+#city {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* Temperature */
+#temp {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin: 0.8rem 0;
+}
+
+/* Weather details */
+#condition,
+#humidity,
+#wind {
+  margin: 0.4rem 0;
+  font-size: 0.95rem;
+  opacity: 0.95;
+}
+
+/* Utility */
+.hidden {
+  display: none;
+}
+
+/* Mobile polish */
+@media (max-width: 420px) {
+  .app {
+    margin: 1rem;
+    padding: 1.5rem 1.2rem;
+  }
+}
